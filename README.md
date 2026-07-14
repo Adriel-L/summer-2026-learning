@@ -17,7 +17,7 @@
 - [x] Introduction to Git
 - [x] Introduction to GitHub
 - [x] GitHub Foundations Part 1
-- [ x] GitHub Foundations Part 2
+- [x] GitHub Foundations Part 2
 
 ## SQL
 - [ ] SQLBolt
