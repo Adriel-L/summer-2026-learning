@@ -15,8 +15,8 @@
 
 ## Git & GitHub
 - [x] Introduction to Git
-- [ ] Introduction to GitHub
-- [ ] GitHub Foundations Part 1
+- [x] Introduction to GitHub
+- [x] GitHub Foundations Part 1
 - [ ] GitHub Foundations Part 2
 
 ## SQL
